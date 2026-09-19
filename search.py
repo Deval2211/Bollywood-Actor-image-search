@@ -68,6 +68,6 @@ def search_by_image(query_image_path: str, top_k: int = 5):
 
 
 if __name__ == "__main__":
-    image_path = "jalpeshsir.webp"
+    image_path = "assets/Soham.png"
     query = sys.argv[1] if len(sys.argv) > 1 else image_path
     search_by_image(query)
